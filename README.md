@@ -7,12 +7,26 @@ I am self-taught, based in India, and I build at night around a retail sales job
 - [ansaribilal.com](https://ansaribilal.com) — my writing and project notes
 - [ansaribilal.art](https://ansaribilal.art) — an archive of AI image and video prompts, organised into collections and credited to their creators
 
+## On PyPI
+
+Seven packages, all installable with `pip`, all MIT.
+
+| Package | What it does |
+|---|---|
+| [`lotr-skills`](https://pypi.org/project/lotr-skills/) | A catalogue of AI agent skills and a command that installs the ones you need into Claude Code, Cursor, Cline, Codex or Antigravity. `pip install lotr-skills` |
+| [`agent2drive`](https://pypi.org/project/agent2drive/) | Connects an agent to your Google Drive in one command, with hash-verified uploads and a scope that only touches files it created. `pip install agent2drive` |
+| [`imgagent`](https://pypi.org/project/imgagent/) | Takes a query from search to ranked, validated, downloaded images with a manifest, deterministic and with no LLM in the loop. `pip install imgagent` |
+| [`ytagent-cli`](https://pypi.org/project/ytagent-cli/) | A YouTube downloader for cloud agents: a chain of download methods, every file verified, and the real error from each method when they all fail. `pip install ytagent-cli` |
+| [`xthread-agent`](https://pypi.org/project/xthread-agent/) | Any public X/Twitter status URL in, the reconstructed thread and its media as JSON and files out. No login, no API keys, no browser. `pip install xthread-agent` |
+| [`agent-video-downloader`](https://pypi.org/project/agent-video-downloader/) | `yt-dlp` for agents: TikTok, Instagram, Douyin, Rednote, Reddit and X.com through one command, with a job queue and a dead-letter path. `pip install agent-video-downloader` |
+| [`agent-video-studio`](https://pypi.org/project/agent-video-studio/) | A content brief plus source TikToks becomes one finished 16:9 YouTube compilation, blurred background and centred source, no editor involved. `pip install agent-video-studio` |
+
 ## Worth a look
 
 - **[linuxify](https://github.com/Bilal140202/linuxify)** — runs Linux developer tools and AI coding CLIs (Cline, Codex, Aider) on an Android phone through Termux and proot. No root, no Docker.
 - **[snip](https://github.com/Bilal140202/snip)** — keeps a project's commands in one committable `.snips` file instead of in someone's memory. Fuzzy matching, variable prompts, auto-detection from eleven file types.
 - **[the-lord-of-the-skills](https://github.com/Bilal140202/the-lord-of-the-skills)** — installs AI agent skills for whichever coding tool you use (Claude Code, Cursor, Cline, Aider, Codex, Antigravity) from one catalogue. `pip install lotr-skills`.
-- **[agent2drive](https://github.com/Bilal140202/agent2drive)** — connects an AI agent to Google Drive in one command, with byte-exact upload verification and a scope that only touches the files it created.
+- **[agent2drive](https://github.com/Bilal140202/agent2drive)** — connects an AI agent to Google Drive in one command, with size, MD5 and SHA-1 verification on every upload and a scope that only touches the files it created.
 - **[momotts](https://github.com/Bilal140202/momotts)** — an Android speech studio that runs entirely on the phone: on-device voice models, no cloud, no upload.
 - **[AuraGallery](https://github.com/Bilal140202/AuraGallery)** — search a photo library by describing what is in it. On-device image search, no account, no upload.
 - **[universal-transcriptor](https://github.com/Bilal140202/universal-transcriptor)** — turns a video or audio file into an English transcript and subtitle file, with a QA pass instead of a best guess.
