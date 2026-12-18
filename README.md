@@ -2,7 +2,7 @@
 
 I build small tools that fix one thing properly. Mostly things I needed and could not buy: a way to run Linux developer tools on an Android phone, a command file that keeps a project's commands in one place, an installer that puts the right AI agent skills on the right machine.
 
-I am self-taught, based in India, and I build at night around a retail sales job. Everything listed here is public and still running.
+I am self-taught, based in Ahmedabad, India, and I build at night around a full-time job. Everything listed here is public and still running.
 
 - [ansaribilal.com](https://ansaribilal.com) — my writing and project notes
 - [ansaribilal.art](https://ansaribilal.art) — an archive of AI image and video prompts, organised into collections and credited to their creators
@@ -22,6 +22,11 @@ Seven packages, all installable with `pip`, all MIT.
 | [`agent-video-studio`](https://pypi.org/project/agent-video-studio/) | A content brief plus source TikToks becomes one finished 16:9 YouTube compilation, blurred background and centred source, no editor involved. `pip install agent-video-studio` |
 
 ## Worth a look
+
+- **[MomoStack](https://momoverse.cv/apps/momostack)** — offline-first Android vault for links, screenshot OCR and notes. Zero telemetry, signed releases; in Google Play closed testing and Indus/PhonePe Appstore review. Source: [momostack-android](https://github.com/Bilal140202/momostack-android).
+- **[perfect-srt](https://ansaribilal.com/blog/perfect-srt-subtitle-fixer-gates-2026/)** — subtitle quality pipeline with protected names and pass/fail gates; produces the English subtitles on my channel.
+- **[Babymonster International](https://www.youtube.com/@BabymonsterInternational)** — my YouTube channel (815 subscribers) of English-subtitled BABYMONSTER videos.
+- **[Nisa Silk Fab](https://nisasilkfab.com)** — our family textile business in Ahmedabad; I run its online presence (WooCommerce, Amazon.in, Flipkart).
 
 - **[linuxify](https://github.com/Bilal140202/linuxify)** — runs Linux developer tools and AI coding CLIs (Cline, Codex, Aider) on an Android phone through Termux and proot. No root, no Docker.
 - **[snip](https://github.com/Bilal140202/snip)** — keeps a project's commands in one committable `.snips` file instead of in someone's memory. Fuzzy matching, variable prompts, auto-detection from eleven file types.
