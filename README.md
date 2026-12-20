@@ -23,9 +23,8 @@ Seven packages, all installable with `pip`, all MIT.
 
 ## Worth a look
 
-- **[MomoStack](https://momoverse.cv/apps/momostack)** — offline-first Android vault for links, screenshot OCR and notes. Zero telemetry, signed releases; in Google Play closed testing and Indus/PhonePe Appstore review. Source: [momostack-android](https://github.com/Bilal140202/momostack-android).
-- **[perfect-srt](https://ansaribilal.com/blog/perfect-srt-subtitle-fixer-gates-2026/)** — subtitle quality pipeline with protected names and pass/fail gates; produces the English subtitles on my channel.
-- **[Babymonster International](https://www.youtube.com/@BabymonsterInternational)** — my YouTube channel (815 subscribers) of English-subtitled BABYMONSTER videos.
+- **[MomoStack](https://momoverse.cv/apps/momostack)** — offline-first Android vault for links, screenshot OCR and notes. Zero telemetry, signed releases; live on the [Indus/PhonePe Appstore](https://indusapp.store/lot5plt4) and [APKPure](https://apkpure.com/momostack/com.momostack.app), listed on [Product Hunt](https://www.producthunt.com/products/momostack); Google Play closed testing. Source: [momostack-android](https://github.com/Bilal140202/momostack-android).
+- **[perfect-srt](https://ansaribilal.com/blog/perfect-srt-subtitle-fixer-gates-2026/)** — subtitle quality pipeline with protected names and pass/fail gates; produces broadcast-ready English subtitle files from foreign-language video.
 - **[Nisa Silk Fab](https://nisasilkfab.com)** — our family textile business in Ahmedabad; I run its online presence (WooCommerce, Amazon.in, Flipkart).
 
 - **[linuxify](https://github.com/Bilal140202/linuxify)** — runs Linux developer tools and AI coding CLIs (Cline, Codex, Aider) on an Android phone through Termux and proot. No root, no Docker.
