@@ -13,7 +13,7 @@ Seven packages, all installable with `pip`, all MIT.
 
 | Package | What it does |
 |---|---|
-| [`lotr-skills`](https://pypi.org/project/lotr-skills/) | A catalogue of 17,670 AI agent skills (365 canonical, 12 kingdoms) and a command that installs the ones you need into Claude Code, Cursor, Cline, Codex or Antigravity: `lotr find` searches, `lotr add` installs. `pip install lotr-skills` |
+| [`lotr-skills`](https://pypi.org/project/lotr-skills/) | A catalogue of 26,582 AI agent skills (365 canonical, 12 kingdoms) and a command that installs the ones you need into Claude Code, Cursor, Cline, Codex or Antigravity: `lotr find` searches, `lotr add` installs. `pip install lotr-skills` |
 | [`agent2drive`](https://pypi.org/project/agent2drive/) | Connects an agent to your Google Drive in one command, with hash-verified uploads and a scope that only touches files it created. `pip install agent2drive` |
 | [`imgagent`](https://pypi.org/project/imgagent/) | Takes a query from search to ranked, validated, downloaded images with a manifest, deterministic and with no LLM in the loop. `pip install imgagent` |
 | [`ytagent-cli`](https://pypi.org/project/ytagent-cli/) | A YouTube downloader for cloud agents: a chain of download methods, every file verified, and the real error from each method when they all fail. `pip install ytagent-cli` |
@@ -29,7 +29,7 @@ Seven packages, all installable with `pip`, all MIT.
 
 - **[linuxify](https://github.com/Bilal140202/linuxify)** — runs Linux developer tools and AI coding CLIs (Cline, Codex, Aider) on an Android phone through Termux and proot. No root, no Docker.
 - **[snip](https://github.com/Bilal140202/snip)** — keeps a project's commands in one committable `.snips` file instead of in someone's memory. Fuzzy matching, variable prompts, auto-detection from eleven file types.
-- **[the-lord-of-the-skills](https://github.com/Bilal140202/the-lord-of-the-skills)** — installs AI agent skills for whichever coding tool you use (Claude Code, Cursor, Cline, Aider, Codex, Antigravity) from one catalogue of 17,670 skills. `pip install lotr-skills`, then `lotr find` / `lotr add`.
+- **[the-lord-of-the-skills](https://github.com/Bilal140202/the-lord-of-the-skills)** — installs AI agent skills for whichever coding tool you use (Claude Code, Cursor, Cline, Aider, Codex, Antigravity) from one catalogue of 26,582 skills. `pip install lotr-skills`, then `lotr find` / `lotr add`.
 - **[agent2drive](https://github.com/Bilal140202/agent2drive)** — connects an AI agent to Google Drive in one command, with size, MD5 and SHA-1 verification on every upload and a scope that only touches the files it created.
 - **[momotts](https://github.com/Bilal140202/momotts)** — an Android speech studio that runs entirely on the phone: on-device voice models, no cloud, no upload.
 - **[AuraGallery](https://github.com/Bilal140202/AuraGallery)** — search a photo library by describing what is in it. On-device image search, no account, no upload.
