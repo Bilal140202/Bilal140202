@@ -13,7 +13,7 @@ Seven packages, all installable with `pip`, all MIT.
 
 | Package | What it does |
 |---|---|
-| [`lotr-skills`](https://pypi.org/project/lotr-skills/) | A catalogue of 26,582 AI agent skills (365 canonical, 12 kingdoms) and a command that installs the ones you need into Claude Code, Cursor, Cline, Codex or Antigravity: `lotr find` searches, `lotr add` installs. `pip install lotr-skills` |
+| [`lotr-skills`](https://pypi.org/project/lotr-skills/) | A catalogue of 26,582 AI agent skills (365 canonical, 12 kingdoms) and a command that installs the ones you need into Claude Code, Cursor, Cline, Codex or Antigravity: `lotr find` searches, `lotr add` installs. `pip install lotr-skills` (v1.6.2) |
 | [`agent2drive`](https://pypi.org/project/agent2drive/) | Connects an agent to your Google Drive in one command, with hash-verified uploads and a scope that only touches files it created. `pip install agent2drive` |
 | [`imgagent`](https://pypi.org/project/imgagent/) | Takes a query from search to ranked, validated, downloaded images with a manifest, deterministic and with no LLM in the loop. `pip install imgagent` |
 | [`ytagent-cli`](https://pypi.org/project/ytagent-cli/) | A YouTube downloader for cloud agents: a chain of download methods, every file verified, and the real error from each method when they all fail. `pip install ytagent-cli` |
