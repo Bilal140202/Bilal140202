@@ -37,3 +37,5 @@ Seven packages, all installable with `pip`, all MIT.
 - **[comet-x-browser](https://github.com/Bilal140202/comet-x-browser)** — a mobile browser for Android with an AI agent inside it that can drive the page, and a switch that hands control back to you.
 
 If you want the longer version of who I am and how I got here, [the About page on my site](https://ansaribilal.com/about/) has it.
+
+Built and maintained with help from [Muse](https://muse.ai/join), my personal AI agent — try it via my invite (referral code `1RPZ2J`; redeem in Settings within 48 hours of joining and we both get 1 billion Muse tokens).
